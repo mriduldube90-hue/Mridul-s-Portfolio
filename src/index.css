@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  :root {
+    /* Background & Text */
+    --background: 210 40% 98%;       /* very light blue-gray */
+    --foreground: 222 47% 11%;       /* dark slate text */
+
+    /* Primary (Buttons, Links, Highlights) */
+    --primary: 222 89% 55%;          /* vibrant indigo/blue */
+    --primary-foreground: 0 0% 100%; /* white text on primary */
+
+    /* Secondary (Cards, Sections) */
+    --secondary: 220 14% 96%;        /* soft gray background */
+    --secondary-foreground: 222 47% 11%; 
+
+    /* Muted (Less important text) */
+    --muted: 220 14% 94%;
+    --muted-foreground: 220 9% 46%;  /* medium gray text */
+
+    /* Accent (Highlights, Hover states) */
+    --accent: 199 89% 48%;           /* cyan/teal accent */
+    --accent-foreground: 0 0% 100%;
+
+    /* Borders, Inputs, Rings */
+    --border: 220 14% 90%;
+    --input: 220 14% 96%;
+    --ring: 222 89% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* 
+@layer base {
+  :root {
+    --background: 0 0% 7%;
+    --foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 9%;
+    --secondary: 0 0% 14.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 0% 14.9%;
+    --accent-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 0 0% 83.1%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+} */
